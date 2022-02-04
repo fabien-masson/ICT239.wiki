@@ -1,1 +1,3 @@
-Welcome to the ICT239 wiki!
+
+# Documentation
+![schema](img/schema.png "image")
