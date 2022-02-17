@@ -1,0 +1,7 @@
+su
+apt-get install sudo
+adduser admin
+usermod -aG sudo admin
+su - admin
+sudo visudo
+"ajouter la ligne << admin ALL=(ALL) NOPASSWD:ALL >> et enregistrer"
